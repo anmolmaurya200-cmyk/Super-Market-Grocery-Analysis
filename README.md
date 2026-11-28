@@ -54,11 +54,8 @@ Also worth noting: West has 32.1% of sales, East 28.4%, Central 23.2% and South 
 
 [Rewrite these in your own words.]
 
-## 8. How to use the dashboard
 
-[Describe your slicers or filters, for example a year or category selector, and what they update.]
-
-## 9. Limitations
+## 8. Limitations
 
 - All orders are from Tamil Nadu, so the results may not apply elsewhere.
 - The Region column does not match geography (for example Vellore appears under North), and North has only 1 order, so region figures should be read with care.
